@@ -3421,7 +3421,7 @@
     },
     {
       "name": "Tracks",
-      "description": "With subscription-level quotas enabled, owners and plan team members of a Professional subscription with Global Track Access can use their Member Key to read existing tracks outside linked profiles. Professional Plan Bundles include this access by default. Include an artist, collaborator, or label associated with the track. Analytics sources follow the eligible subscription, and each distinct track uses one slot in its monthly allowance, shared with MCP.",
+      "description": "Owners and plan team members of a Professional subscription with Global Track Access can use their Member Key to read existing tracks outside linked profiles. Professional Plan Bundles include this access by default. Include an artist, collaborator, or label associated with the track. Analytics sources follow the eligible subscription, and each distinct track uses one slot in its monthly allowance, shared with MCP.",
       "item": [
         {
           "name": "Get Track Info",
